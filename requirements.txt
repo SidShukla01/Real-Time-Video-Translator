@@ -1,0 +1,5 @@
+numpy 
+librosa
+matplotlib
+faster-whisper
+torch
